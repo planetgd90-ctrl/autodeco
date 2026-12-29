@@ -1,0 +1,9 @@
+{
+	"geode": "6.2.0",
+	"gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+	"id": "user.autodeco",
+	"name": "Auto Deco",
+	"version": "v1.0.0",
+	"developer": "user",
+	"description": "Free layout generator and auto decoration in the editor."
+}
